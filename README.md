@@ -1,1 +1,4 @@
-Kevin Sunderland 
+Kevin Sunderland
+
+sunderke@oregonstate.edu
+
